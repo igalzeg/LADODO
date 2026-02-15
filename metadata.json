@@ -1,0 +1,5 @@
+{
+  "name": "Dudo - Liar's Dice (Multiplayer)",
+  "description": "A fully wordless, icon-based multiplayer Dudo game using Firebase for real-time synchronization. Aces are wild, bidding requires increases in quantity or value.",
+  "requestFramePermissions": []
+}
